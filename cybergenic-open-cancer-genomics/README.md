@@ -5,8 +5,9 @@ Descriptive documentation for the **Cybergenic Open Cancer Genomics Datasets** h
 - **Web documentation:** https://cybergenic.im/data/aws-open-data
 - **Tutorial notebook:** [`get-to-know-a-dataset.ipynb`](get-to-know-a-dataset.ipynb)
 - **Permanent DataCite DOI:** [`10.57967/hf/12552`](https://doi.org/10.57967/hf/12552)
-- **Target S3 bucket:** `s3://cybergenic-open-cancer-genomics/` (region `us-east-1`, public read-only, unsigned access)
-- **Byte-identical live mirror (during S3 onboarding):** https://huggingface.co/datasets/cybergenic/preclinical-model-fidelity-atlas
+- **Live S3 bucket:** `s3://cybergenic-open-cancer-genomics/` (region `us-east-1`, public read-only, unsigned access; 28 objects, 7.34 MB, SHA-256 verified)
+- **SNS notifications topic:** `arn:aws:sns:us-east-1:879275151272:cybergenic-open-cancer-genomics-object_created`
+- **Byte-identical DataCite DOI mirror:** https://huggingface.co/datasets/cybergenic/preclinical-model-fidelity-atlas
 
 ## S3 Bucket Layout
 
@@ -65,7 +66,7 @@ s3://cybergenic-open-cancer-genomics/
 2. **`data/clinical-translation/` (CC BY 4.0):**
    - 52 preregistered multivariable survival and real-world time-on-treatment (rwTOT) summary contrasts across 28,117 human cancer patients (MSK-CHORD, Samstein ICI, TCGA PanCancer Atlas, SU2C/PCF mCRPC). Zero patient-level rows.
 3. **`data/coalteration-scan/` (CC BY-NC 4.0):**
-   - Burden-aware co-occurrence and mutual exclusivity statistics (`scan_pair_stats.parquet`) and clinical group mutation frequencies (`gene_groups.parquet`) across 56 tumour cohorts.
+   - Burden-aware co-occurrence and mutual exclusivity statistics (`scan_pair_stats.parquet`) and clinical group mutation frequencies (`gene_groups.parquet`) across 59 tumour cohorts (196,184 tests, 63,279 distinct pairs).
 4. **`data/cell-line-qc/` (CC BY-NC 4.0):**
    - Cell-line to primary-tumour transcriptional resemblance, CRISPR behaviour, and wild-type-by-absence genotype QC benchmarks.
 
