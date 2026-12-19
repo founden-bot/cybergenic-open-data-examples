@@ -14,5 +14,7 @@ Official tutorial notebooks and descriptive documentation for the **Cybergenic O
 - **Python SDK & CLI (Apache-2.0):** https://github.com/founden-bot/cybergenic
 - **Live Documentation:** https://cybergenic.im/data/aws-open-data
 - **DataCite DOI:** https://doi.org/10.57967/hf/12552
+- **Software Heritage Archive:** https://archive.softwareheritage.org/swh:1:snp:22136808de33fba4eb7cd61fd3929802b916c226/
+- **Interactive Colab Notebook:** https://colab.research.google.com/github/founden-bot/cybergenic/blob/main/notebooks/cybergenic_fidelity_audit_colab.ipynb
 - **Interactive Explorer:** https://cybergenic.im/fidelity-atlas
 - **Contact:** hello@cybergenic.im
