@@ -1,20 +1,26 @@
-# Cybergenic Open Data Examples (AWS Registry of Open Data)
+# Cybergenic Open Cancer Genomics Examples
 
-Official tutorial notebooks and descriptive documentation for the **Cybergenic Open Cancer Genomics Datasets** sponsored through the AWS Open Data Sponsorship Program.
+Tutorials and documentation for the **open** layer of Cybergenic's cancer-genomics data, hosted through the AWS Open Data Sponsorship Program and managed by O-mega Enterprise, Inc.
+
+This repository covers **only what is open**. Cybergenic's engine outputs (corrected drug-target lists, the model-fidelity frontier and atlas, model-selection, proteome and screen-confounder tables) are the company's licensed intellectual property and are not distributed here. To evaluate or license them, see https://cybergenic.im/licensing (the contracting party is O-mega Enterprise, Inc.).
+
+## What is open here
+
+- Human clinical-translation benchmark: aggregate, non-ranking observational contrasts (overall survival, metastasis tropism, drug-specific boundaries), CC BY 4.0.
+- Burden-aware tumour co-alteration scan: gene-pair statistics, CC BY-NC 4.0.
+- The per-cancer-type model-class fidelity verdict (Finding A), CC BY 4.0.
+- The 2026 technical preprints (published papers).
+
+These are the public proof layer: method and headline results with no actionable target, drug or model named. The named, actionable outputs are licensed.
 
 ## Contents
 
-- [`cybergenic-open-cancer-genomics/get-to-know-a-dataset.ipynb`](cybergenic-open-cancer-genomics/get-to-know-a-dataset.ipynb): 101-level guided tour following the AWS Open Data *Get To Know A Dataset* template (bucket prefix layout, data loading with `boto3` + Polars, 2D vs. 3D organoid expression fidelity and 3,094-model modality readiness visualizations, clinical translation example, and community challenge).
-- [`cybergenic-open-cancer-genomics/cybergenic_cli_quickstart.py`](cybergenic-open-cancer-genomics/cybergenic_cli_quickstart.py): One-command walkthrough using the zero-dependency Apache-2.0 [`cybergenic`](https://github.com/founden-bot/cybergenic) Python SDK/CLI to audit CRISPR target lists (17,916-gene 3-Axis Atlas + Complex I 41-subunit deduplication + 26-gene HCMI GDC STAR-Counts QC guard), audit cancer cell-line panels from S3, and cryptographically SHA-256 verify the 2026 Technical Preprint PDF.
-- [`cybergenic-open-cancer-genomics/README.md`](cybergenic-open-cancer-genomics/README.md): Complete descriptive documentation, S3 prefix architecture, data dictionary, licensing terms, and AWS CLI / Amazon Athena access examples.
+- [`cybergenic-open-cancer-genomics/README.md`](cybergenic-open-cancer-genomics/README.md): S3 layout and access for the open layer.
+- [`cybergenic-open-cancer-genomics/cybergenic_cli_quickstart.py`](cybergenic-open-cancer-genomics/cybergenic_cli_quickstart.py): a short walkthrough of the open, keyless REST endpoints.
 
 ## Links
 
-- **2026 Technical Preprint & Python CLI:** https://cybergenic.im/preprints
-- **Python SDK & CLI (Apache-2.0):** https://github.com/founden-bot/cybergenic
-- **Live Documentation:** https://cybergenic.im/data/aws-open-data
-- **DataCite DOI:** https://doi.org/10.57967/hf/12552
-- **Software Heritage Archive:** https://archive.softwareheritage.org/swh:1:snp:22136808de33fba4eb7cd61fd3929802b916c226/
-- **Interactive Colab Notebook:** https://colab.research.google.com/github/founden-bot/cybergenic/blob/main/notebooks/cybergenic_fidelity_audit_colab.ipynb
-- **Interactive Explorer:** https://cybergenic.im/fidelity-atlas
-- **Contact:** hello@cybergenic.im
+- Open-data documentation: https://cybergenic.im/data/aws-open-data
+- Preprints: https://cybergenic.im/preprints
+- Evaluate or license the engine outputs: https://cybergenic.im/licensing
+- Contact: hello@cybergenic.im
