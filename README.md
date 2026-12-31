@@ -22,5 +22,8 @@ These are the public proof layer: method and headline results with no actionable
 
 - Open-data documentation: https://cybergenic.im/data/aws-open-data
 - Preprints: https://cybergenic.im/preprints
+- Multi-center decision-change proof (N = 8,527 patients across 8 US/European centers + 358 unseen NCI PDC phosphoproteomes, zero PhosphoSitePlus): https://cybergenic.im/model-match/decision-change-proof
+- Confidential Panel Audit ($0 blinded evaluation or Pro/Team): https://cybergenic.im/model-match/panel-audit#eval=1
+- AWS Marketplace ($99/mo or $990/yr): https://aws.amazon.com/marketplace/pp/prodview-dzohi7nnoh3la
 - Evaluate or license the engine outputs: https://cybergenic.im/licensing
 - Contact: hello@cybergenic.im
