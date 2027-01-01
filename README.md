@@ -22,7 +22,7 @@ These are the public proof layer: method and headline results with no actionable
 
 - Open-data documentation: https://cybergenic.im/data/aws-open-data
 - Preprints: https://cybergenic.im/preprints
-- Multi-center decision-change proof (N = 8,527 patients across 8 US/European centers + 358 unseen NCI PDC phosphoproteomes, zero PhosphoSitePlus): https://cybergenic.im/model-match/decision-change-proof
+- We withdraw the earlier claim of clinical validation for model selection. Some patient records overlapped. These retrospective studies did not compare the performance of cancer models chosen by two methods. See [study methods and limits](https://cybergenic.im/model-match/decision-change-proof).
 - Confidential Panel Audit ($0 blinded evaluation or Pro/Team): https://cybergenic.im/model-match/panel-audit#eval=1
 - AWS Marketplace ($99/mo or $990/yr): https://aws.amazon.com/marketplace/pp/prodview-dzohi7nnoh3la
 - Evaluate or license the engine outputs: https://cybergenic.im/licensing
@@ -33,7 +33,7 @@ These are the public proof layer: method and headline results with no actionable
 
 - **CG-ISO-02 v2.1 Zero-PhosphoSitePlus Pan-Oncology Phosphosite Resolution:** Derived strictly from open-license reference proteomes (UniProtKB, curated NCBI RefSeq, Ensembl GRCh38) across **85 druggable oncology genes and 102 canonical regulatory sites** with zero hand-typed isoform offsets and zero PhosphoSitePlus commercial licensing restrictions (pre-registered SHA-256 2e43d5ad). Across 12 strictly disjoint unseen NCI PDC clinical cohorts (168,388 rows), achieves **99.1% exact recall (230/232), 100.0% precision (0 FP), 100% Ensembl recall (132/132), and 110/110 dual-site withholding**, significantly outperforming locked ProtMapper 0.0.29 (87.1%, 202/232, 4 silent FPs; **BH q = 4.93e-7**; non-EGFR/non-SRC 218/220 vs 195/220, **BH q = 8.47e-6**).
 - **Direct Same-Tumor pY vs Global-IMAC Proof (240 Human Tumors):** Across 4 matched clinical cohorts (240 exact same human tumors), pY-enriched mean detection is **88.5% vs 3.6% in Global IMAC**, with **67/70 (95.7%)** robust tyrosine phosphosites completely invisible (0.0%) in Global IMAC (paired Wilcoxon p = 3.96e-14, **BH q = 1.19e-13**), directly validating Panel Audit's automated IMAC pY dropout abstention.
-- **Unseen 3D Organoid (CRC & Ovarian PDO) & Multi-Center Clinical Proof:** Passes **9/10 primary endpoints (BH q < 0.05)** on unseen 3D tri-omic CRC PDOs (catching mutation-negative TP53-deleted organoids; 18/18 clean microarray RNA abstention), **11.68x WEE1/DDR IC50 lift** & **6.67x Afatinib lift** on unseen 3D ovarian PDOs, and **N = 8,527 patients across 8 US/EU clinical centers** (12/23 BH q < 0.05).
+- **Unseen 3D Organoid (CRC & Ovarian PDO):** Passes **9/10 primary endpoints (BH q < 0.05)** on unseen 3D tri-omic CRC PDOs (catching mutation-negative TP53-deleted organoids; 18/18 clean microarray RNA abstention), **11.68x WEE1/DDR IC50 lift** & **6.67x Afatinib lift** on unseen 3D ovarian PDOs.
 - **Proof Brief DOI:** [10.5281/zenodo.25820847](https://zenodo.org/record/25820847) | **Interactive Panel Audit:** https://cybergenic.im/model-match/panel-audit | **Decision-Change Proof:** https://cybergenic.im/model-match/decision-change-proof
 <!-- CYBERGENIC_PROOF_UPDATE_END -->
 
