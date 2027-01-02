@@ -46,3 +46,13 @@ These are the public proof layer: method and headline results with no actionable
 - **Clinical MS / K-GG Assay-Blindness Guardrails:** tryptic K-GG activating neddylation-site peptide-blindness abstention (`0/3` cohorts on 5-aa tryptic cleavage sites vs `248/248` detectable 12-aa sites) and unfractionated DIA-MS E3-receptor dropout abstention (`p = 3.15e-5`).
 - **CRISPR E3 Escape Asymmetry & Epithelial Efflux/Glue Gates:** E3 resistance-escape asymmetry (`p = 0.00269`), epithelial peptidomimetic/bivalent UPS & degrader efflux gating (`q = 9.85e-8` to `0.030`, boronates exempt `p = 0.214-0.240`), and continuous molecular-glue E3 RNA gating (`q = 1.05e-5` vs bulk MS `p = 0.837`). Six refuted sub-claims excluded before release.
 - Full method summary: https://cybergenic.im/model-match/decision-change-proof | Confidential Panel Audit: https://cybergenic.im/model-match/panel-audit
+### 3D PDO Normal-Overgrowth, Multi-Omic QC & Pre-Screen ROI (v2.4.0, Live)
+- **Live 60-second coded check (no account required):** https://cybergenic.im/panel-qc
+- **2-page Executive Proof Brief (PDF):** https://cybergenic.im/data/Cybergenic-2027-3D-PDO-ROI-and-MultiOmic-QC-Brief.pdf
+- **Zero-overlap unseen benchmarks:** Pillar 23B (Array-Free RNA+WES) `95.8%` recall at `0.000%` FPR (`MCC +0.9673`, 19 unseen cohorts); Pillar 23C (single-assay RNA-seq) `46/46` diploid-clean recall at `0/21` cancer PDO FPR; 4-biobank paired PDO ROI (NCI HCMI 2025, MSK Bladder/Prostate, Endometrial 2021; `n = 757`, `448` paired, 15 organs) `100.0%` in-scope epithelial parental driver-dropout RRR at `0/367` FPR (`p = 1.19e-7`; HCMI PURPLE purity `p = 2.08e-4`); NatComm 2022 PDAC `3/3` normal organoids from RNA-seq alone at `0/80` exocrine PDAC FPR (`p = 1.09e-5`) preserving clinical RFS (`p = 0.0056`); Schutte 2017 CRC `+0.1107` to `+0.2203` anti-EGFR AUROC recovery under `15%-25%` overgrowth contamination.
+
+```bash
+curl -s -X POST https://cybergenic.im/api/pilot-eval \
+  -H "Content-Type: application/json" \
+  -d '{"mode":"pdo_arrayfree_sample"}'
+```
